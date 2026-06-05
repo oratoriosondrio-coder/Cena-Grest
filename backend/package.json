@@ -1,0 +1,17 @@
+{
+    "name": "cena-grest-backend",
+    "description": "Log completa nel package.json del Root",
+    "version": "1.0.0",
+    "private": false,
+    "dependencies": {
+        "express": "^4.18.2",
+        "cors": "^2.8.5",
+        "body-parser": "^1.20.2",
+        "dotenv": "^16.0.3",
+        "pg": "^8.10.0"
+    },
+    "scripts": {
+        "dev": "node server.js",
+        "stop": "kill $(lsof -t -i:3000)"
+    }
+}
